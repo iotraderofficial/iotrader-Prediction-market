@@ -1,0 +1,5 @@
+IotraderOracle
+==============
+
+.. autosolcontract:: IotraderOracle
+   :members:
