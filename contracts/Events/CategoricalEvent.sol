@@ -3,6 +3,9 @@ import "../Events/Event.sol";
 import "@gnosis.pm/util-contracts/contracts/Proxy.sol";
 
 
+
+
+
 contract CategoricalEventProxy is Proxy, EventData {
 
     /// @dev Contract constructor validates and sets basic event properties
